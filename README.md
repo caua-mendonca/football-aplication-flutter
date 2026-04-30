@@ -1,72 +1,156 @@
-# Football Movies App 🎬⚽
+# ⚽ Football Movies App
 
-Um aplicativo Flutter que permite aos usuários descobrir e favoritar filmes e séries sobre futebol usando a API do The Movie Database (TMDB), com autenticação e armazenamento de favoritos através do Firebase.
+<p align="center">
+  <img src="screenshots/banner.png" alt="Football Movies App" width="600"/>
+</p>
 
-## Características
+<p align="center">
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-3.24-02569B?logo=flutter" alt="Flutter"/></a>
+  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-3.5-0175C2?logo=dart" alt="Dart"/></a>
+  <a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-Auth%20%7C%20Firestore-FFCA28?logo=firebase" alt="Firebase"/></a>
+  <a href="https://www.themoviedb.org"><img src="https://img.shields.io/badge/TMDB-API-01D277?logo=themoviedb" alt="TMDB"/></a>
+  <img src="https://img.shields.io/badge/License-MIT-green" alt="License"/>
+</p>
 
-✨ **Autenticação com Firebase**
-- Cadastro de novos usuários com email e senha
-- Login seguro
-- Gerenciamento de estado de autenticação em tempo real
+> Descubra e favorite filmes e séries sobre futebol. Autenticação real com Firebase, dados da TMDB API e favoritos sincronizados na nuvem.
 
-🎬 **Integração com TMDB API**
-- Busca de filmes e séries sobre futebol
-- Exibição de títulos populares
-- Detalhes completos do filme (sinopse, rating, data de lançamento, etc.)
+---
 
-❤️ **Sistema de Favoritos**
-- Adicione e remova filmes dos favoritos
-- Sincronização com Firestore
-- Lista de favoritos por usuário
+## 🌐 Demo
 
-🎨 **Interface Intuitiva**
-- Design moderno com tema verde (inspirado em Spotify)
-- Grid de filmes responsivo
-- Detalhes com imagens de alta qualidade
+| Plataforma | Link |
+|------------|------|
+| 🌍 Web | [football-movies-app.web.app](https://football-movies-app.web.app) |
+| 📱 APK Android | [Baixar APK](https://github.com/caua-mendonca/football-aplication-flutter/releases/latest) |
 
-## Tecnologias Utilizadas
+---
 
-### Frontend
-- **Flutter 3.24.0** - Framework mobile multiplataforma
-- **Dart 3.5.0+** - Linguagem de programação
-- **Riverpod 2.4.0+** - State management e dependency injection
-- **GoRouter 12.0+** - Roteamento declarativo
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/01_login.png" width="200" alt="Login"/>
+  <img src="screenshots/02_register.png" width="200" alt="Cadastro"/>
+  <img src="screenshots/03_home.png" width="200" alt="Home"/>
+  <img src="screenshots/04_detail.png" width="200" alt="Detalhes"/>
+  <img src="screenshots/05_favorites.png" width="200" alt="Favoritos"/>
+</p>
+
+| Login | Cadastro | Home | Detalhes | Favoritos |
+|-------|----------|------|----------|-----------|
+| Autenticação com Firebase | Criação de conta | Grid de filmes + busca | Informações completas | Sincronizado com Firestore |
+
+---
+
+## ✨ Funcionalidades
+
+- **Autenticação completa** — cadastro, login e logout com Firebase Auth
+- **Catálogo de filmes** — busca e listagem via TMDB API
+- **Filtros** — por avaliação (⭐ 7.0+, 8.0+) e ano (2023, 2024)
+- **Detalhes do filme** — poster, sinopse, rating, data de lançamento
+- **Favoritos** — adicionar/remover, sincronizados por usuário no Firestore
+- **Perfil do usuário** — menu com nome, email e opção de sair da conta
+- **Multiplataforma** — Android, Web e Desktop
+
+---
+
+## 🛠 Tecnologias
+
+### Core
+| Tecnologia | Versão | Uso |
+|------------|--------|-----|
+| [Flutter](https://flutter.dev) | 3.24+ | Framework UI multiplataforma |
+| [Dart](https://dart.dev) | 3.5+ | Linguagem de programação |
+
+### State Management & Navegação
+| Pacote | Versão | Uso |
+|--------|--------|-----|
+| [flutter_riverpod](https://riverpod.dev) | 2.4+ | State management e DI |
+| [go_router](https://pub.dev/packages/go_router) | 12.0+ | Roteamento declarativo |
 
 ### Backend & APIs
-- **Firebase Authentication** - Autenticação de usuários
-- **Cloud Firestore** - Banco de dados para favoritos
-- **The Movie Database API (TMDB)** - Base de dados de filmes
+| Serviço | Uso |
+|---------|-----|
+| [Firebase Authentication](https://firebase.google.com/products/auth) | Login/Cadastro com email e senha |
+| [Cloud Firestore](https://firebase.google.com/products/firestore) | Armazenamento de favoritos na nuvem |
+| [TMDB API](https://www.themoviedb.org/documentation/api) | Base de dados de filmes e séries |
 
-### UI & Widgets
-- **Google Fonts** - Fontes modernas
-- **Cached Network Image** - Cache de imagens de rede
-- **Share Plus** - Compartilhamento de filmes
-- **Material3** - Design system moderno
+### UI & Utilitários
+| Pacote | Uso |
+|--------|-----|
+| [cached_network_image](https://pub.dev/packages/cached_network_image) | Cache de imagens |
+| [google_fonts](https://pub.dev/packages/google_fonts) | Tipografia |
+| [share_plus](https://pub.dev/packages/share_plus) | Compartilhamento |
+| [freezed](https://pub.dev/packages/freezed) | Modelos imutáveis |
+| [dio](https://pub.dev/packages/dio) | Cliente HTTP |
 
-### Utilities
-- **Freezed** - Geração de código para modelos imutáveis
-- **JSON Serializable** - Serialização JSON automática
-- **Logger** - Logging e debugging
-- **Intl** - Internacionalização e formatação
+---
 
-## Requisitos
+## 🏗 Arquitetura
 
-- **Flutter 3.5.0+**
-- **Dart 3.5.0+**
-- **Android SDK** (para compilar APK)
-- **Conta Firebase** (para autenticação e Firestore)
-- **Chave API TMDB** (gratuita em https://www.themoviedb.org/settings/api)
+O projeto segue **Clean Architecture** com separação em 4 camadas:
 
-## Instalação e Configuração
-
-### 1. Clonar o Repositório
-
-```bash
-git clone https://github.com/seu-usuario/football_movies_app.git
-cd football_movies_app
+```
+┌──────────────────────────────────────────────────────────────┐
+│                    PRESENTATION LAYER                        │
+│   Pages · Widgets · Riverpod Providers (StateNotifier)       │
+└──────────────────────┬───────────────────────────────────────┘
+                       │ ref.watch / ref.read
+┌──────────────────────▼───────────────────────────────────────┐
+│                    DOMAIN LAYER                              │
+│   Entities (User, Movie, Favorite) · Repository Interfaces   │
+└──────────────────────┬───────────────────────────────────────┘
+                       │ implements
+┌──────────────────────▼───────────────────────────────────────┐
+│                    DATA LAYER                                │
+│   DataSources (Firebase, TMDB) · Models (Freezed/JSON)       │
+└──────────────────────┬───────────────────────────────────────┘
+                       │
+┌──────────────────────▼───────────────────────────────────────┐
+│                 EXTERNAL SERVICES                            │
+│          Firebase Auth / Firestore · TMDB REST API           │
+└──────────────────────────────────────────────────────────────┘
 ```
 
-### 2. Instalar Dependências
+```
+lib/
+├── main.dart
+├── config/                    # Firebase e tema
+├── core/
+│   ├── constants/             # URLs, chaves de API
+│   ├── exceptions/            # Exceções customizadas
+│   └── network/               # Cliente HTTP (Dio)
+├── features/
+│   ├── auth/                  # Autenticação
+│   │   ├── data/              #   datasources, repositories
+│   │   ├── domain/            #   entities, interfaces
+│   │   └── presentation/      #   pages, providers
+│   ├── movies/                # Filmes (mesma estrutura)
+│   └── favorites/             # Favoritos (mesma estrutura)
+└── shared/
+    └── widgets/               # Widgets reutilizáveis
+```
+
+> Diagrama completo e detalhado: [ARCHITECTURE.md](ARCHITECTURE.md)
+
+---
+
+## 🚀 Como Rodar
+
+### Pré-requisitos
+
+- [Flutter SDK 3.5+](https://docs.flutter.dev/get-started/install)
+- [Git](https://git-scm.com)
+- Conta no [Firebase](https://firebase.google.com) (gratuita)
+- Chave de API do [TMDB](https://www.themoviedb.org/settings/api) (gratuita)
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/caua-mendonca/football-aplication-flutter.git
+cd football-aplication-flutter
+```
+
+### 2. Instalar dependências
 
 ```bash
 flutter pub get
@@ -74,153 +158,137 @@ flutter pub get
 
 ### 3. Configurar Firebase
 
-1. Acesse [Firebase Console](https://console.firebase.google.com/)
-2. Crie um novo projeto
-3. Habilite **Authentication** (Email/Password)
-4. Habilite **Cloud Firestore** (modo Blaze)
-5. Baixe `google-services.json` para Android e coloque em `android/app/`
-6. Atualize as credenciais em `lib/config/firebase_options.dart`
+1. Acesse o [Firebase Console](https://console.firebase.google.com/) e abra o projeto
+2. Em **Authentication → Sign-in method**, ative **Email/Senha**
+3. Em **Firestore Database**, crie o banco em modo de teste
+4. Baixe `google-services.json` e coloque em `android/app/`
+5. Atualize `lib/config/firebase_options.dart` com as credenciais do seu projeto
 
 ### 4. Configurar TMDB API
 
-1. Acesse https://www.themoviedb.org/settings/api
-2. Gere uma API key
-3. Atualize em `lib/core/constants/app_constants.dart`:
+Abra `lib/core/constants/app_constants.dart` e insira sua chave:
 
 ```dart
-static const String tmdbApiKey = 'SUA_CHAVE_API_AQUI';
+static const String tmdbApiKey = 'SUA_CHAVE_AQUI';
 ```
 
-### 5. Gerar Código (Build Runner)
-
-```bash
-flutter pub run build_runner build --delete-conflicting-outputs
-```
-
-## Como Usar
-
-### Rodando no Emulador
+### 5. Executar
 
 ```bash
 # Listar dispositivos disponíveis
 flutter devices
 
-# Rodar no emulador padrão
-flutter run
-
-# Rodar em um dispositivo específico
-flutter run -d emulator-5554
-```
-
-### Compilando APK Release
-
-```bash
-# Build APK release otimizado
-flutter build apk --release
-
-# APK está em: build/app/outputs/flutter-apk/app-release.apk
-
-### Rodar no CHROME
-
+# Rodar no Chrome (Web)
 flutter run -d chrome
 
+# Rodar no Android (emulador ou device)
+flutter run -d android
 
+# Rodar no Windows
+flutter run -d windows
 ```
-
-## Estrutura do Projeto
-
-```
-lib/
-├── main.dart                      # Ponto de entrada
-├── config/                        # Configuração
-│   ├── firebase_config.dart
-│   ├── firebase_options.dart
-│   ├── theme.dart                 # Tema da aplicação
-│   └── routes.dart                # Roteamento
-├── core/                          # Camada core
-│   ├── network/
-│   │   └── api_client.dart        # Cliente HTTP (Dio)
-│   ├── exceptions/
-│   │   └── app_exceptions.dart    # Exceções customizadas
-│   └── constants/
-│       └── app_constants.dart     # Constantes da app
-├── features/                      # Features (domínios)
-│   ├── auth/
-│   │   ├── data/                  # Data layer
-│   │   │   ├── datasources/
-│   │   │   └── repositories/
-│   │   ├── domain/                # Domain layer
-│   │   │   ├── entities/
-│   │   │   └── repositories/
-│   │   └── presentation/          # Presentation layer
-│   │       ├── providers/
-│   │       ├── pages/
-│   │       └── widgets/
-│   ├── movies/                    # Estrutura similar
-│   │   ├── data/
-│   │   ├── domain/
-│   │   └── presentation/
-│   └── favorites/                 # Estrutura similar
-│       ├── data/
-│       ├── domain/
-│       └── presentation/
-└── shared/                        # Componentes compartilhados
-    ├── widgets/
-    ├── services/
-    └── utils/
-```
-
-## Fluxo de Dados
-
-```
-User Input (UI)
-       ↓
-Riverpod Provider
-       ↓
-Repository (Business Logic)
-       ↓
-DataSource (API/Firebase)
-       ↓
-External Service (TMDB / Firebase)
-       ↓
-Model → Entity
-       ↓
-UI Update (Consumer Widget)
-```
-
-## Arquitetura
-
-A aplicação segue a **Clean Architecture** com separação de responsabilidades:
-
-- **Presentation**: UI, páginas, widgets, e state management (Riverpod)
-- **Domain**: Entidades, interfaces de repositórios e lógica de negócio
-- **Data**: Implementação de repositórios, datasources e modelos
-
-Para detalhes completos, veja [ARCHITECTURE.md](ARCHITECTURE.md).
-
-## Troubleshooting
-
-### Firebase não conecta
-- Verifique credenciais em `firebase_options.dart`
-- Confirme que arquivo `google-services.json` está no diretório correto
-- Verifique regras de firestore (modo Blaze)
-
-### API TMDB retorna 401
-- Verifique que a chave API está correta em `app_constants.dart`
-- Confirm que a chave não expirou
-- Teste a chave em: https://www.themoviedb.org/settings/api/request
-
-### Erro ao compilar APK
-```bash
-flutter clean
-flutter pub run build_runner build --delete-conflicting-outputs
-flutter build apk --release
-```
-
-## Licença
-
-Este projeto está licenciado sob a MIT License.
 
 ---
 
-**Desenvolvido com ❤️ em Flutter**
+## 📦 Build
+
+### APK Android (Release)
+
+```bash
+flutter build apk --release
+# Arquivo gerado: build/app/outputs/flutter-apk/app-release.apk
+```
+
+### Web
+
+```bash
+flutter build web --release
+# Arquivos gerados em: build/web/
+```
+
+### Deploy Web no Firebase Hosting
+
+```bash
+# Instalar Firebase CLI (uma vez)
+npm install -g firebase-tools
+
+# Login no Firebase
+firebase login
+
+# Inicializar hosting no projeto (uma vez)
+firebase init hosting
+# → Diretório público: build/web
+# → Configure as single-page app: Yes
+
+# Build e deploy
+flutter build web --release
+firebase deploy --only hosting
+```
+
+---
+
+## 🧪 Geração de Código
+
+O projeto usa `freezed` e `json_serializable` para geração de código:
+
+```bash
+flutter pub run build_runner build --delete-conflicting-outputs
+```
+
+---
+
+## 🔥 Estrutura do Firebase
+
+### Authentication
+- Provedor: **Email/Senha**
+
+### Firestore
+```
+users/
+  {uid}/
+    favorites/
+      {movieId}/
+        id: int
+        title: string
+        posterPath: string
+        addedAt: timestamp
+```
+
+---
+
+## 🐛 Troubleshooting
+
+| Problema | Solução |
+|----------|---------|
+| `configuration-not-found` | Ativar Email/Senha em Firebase Authentication → Sign-in method |
+| TMDB retorna `401` | Verificar a API key em `app_constants.dart` |
+| Erro de build Android | `flutter clean && flutter pub get && flutter build apk` |
+| Imagens não carregam | Verificar conexão com a internet e validade da API key |
+
+---
+
+## 📁 Arquivos de Referência
+
+| Arquivo | Descrição |
+|---------|-----------|
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Diagrama completo da arquitetura |
+| [BUILDING.md](BUILDING.md) | Instruções de build detalhadas |
+| [COMO_TESTAR.md](COMO_TESTAR.md) | Guia de testes manuais |
+
+---
+
+## 👤 Autor
+
+**Cauã Mendonça**
+- GitHub: [@caua-mendonca](https://github.com/caua-mendonca)
+- Email: cauamendooncaa55@gmail.com
+
+---
+
+## 📄 Licença
+
+Este projeto está licenciado sob a [MIT License](LICENSE).
+
+---
+
+<p align="center">Desenvolvido com Flutter + Firebase</p>

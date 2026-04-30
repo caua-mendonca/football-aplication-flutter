@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330895938055",
+    "project_id": "football-movies-app",
+    "storage_bucket": "football-movies-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330895938055:android:a0ec8ab26de827aa6790a2",
+        "android_client_info": {
+          "package_name": "com.football.movies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD98eI0PSm1LNkGUC9--Zax_jeYVLn0oRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
