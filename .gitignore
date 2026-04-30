@@ -41,6 +41,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+# Firebase CLI cache
+.firebase/
+
+# Flutter metadata
+.metadata
+
 # Secrets (chaves privadas e senhas — NÃO versionar)
 *.key
 *.jks
